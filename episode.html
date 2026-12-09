@@ -137,13 +137,13 @@
     }).join("");
   }
 
-  var e = PP.episodeById(q("id"));
+  var e = PP.episodeById(window.__EP_ID || q("id"));
   if (!e) { document.querySelector("article").innerHTML = '<div class="wrap" style="padding:80px 0;text-align:center"><h1 class="h-sec">הפרק לא נמצא</h1><p class="lead" style="margin-inline:auto">אולי הקישור השתנה. חזרו לעמוד הבית.</p><div style="margin-top:20px"><a class="btn btn--primary" href="index.html">לעמוד הבית</a></div></div>'; return; }
   var c = PP.countryByCode(e.country) || {he:"",flag:"",code:""};
 
   document.title = e.title + " · מטוסי נייר";
   // Update meta tags for SEO + social previews
-  var epUrl = 'https://paperplanes.co.il/episode.html?id=' + encodeURIComponent(e.id);
+  var epUrl = 'https://paperplanes.co.il/episodes/' + encodeURIComponent(e.id) + '.html';
   var epImg = e.cover || 'https://paperplanes.co.il/assets/podcast-cover.jpg';
   var epDesc = (e.description || '').substring(0, 200);
   document.querySelector('meta[name="description"]').setAttribute('content', epDesc);

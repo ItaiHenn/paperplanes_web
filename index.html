@@ -296,7 +296,7 @@
     var c = PP.countryByCode(e.country)||{};
     var cover = e.cover || "assets/logo.jpg";
     var ttl = (T.lang==="en" && e.title_en) ? e.title_en : e.title;
-    return '<a class="card" href="episode.html?id='+e.id+'">'+
+    return '<a class="card" href="episodes/'+e.id+'.html">'+
       '<div class="card__media"><img src="'+cover+'" alt="'+ttl+'">'+
         '<span class="card__tag">'+(c.flag||"🎙️")+' '+(c.flag ? nm(c) : "כללי")+'</span></div>'+
       '<div class="card__body">'+

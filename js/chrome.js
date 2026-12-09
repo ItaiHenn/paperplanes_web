@@ -216,7 +216,7 @@
         var ttl = (T.lang==="en" && e.title_en) ? e.title_en : e.title;
         var ctry = PP2.countryByCode(e.country);
         var tag = ctry ? (ctry.flag+" "+(T.lang==="he"?ctry.he:ctry.en)) : "🎙️ כללי";
-        return '<a href="episode.html?id='+e.id+'" style="display:flex;align-items:center;gap:14px;padding:12px 18px;text-decoration:none;border-bottom:1px solid #eef3f5;transition:.12s" '+
+        return '<a href="episodes/'+e.id+'.html" style="display:flex;align-items:center;gap:14px;padding:12px 18px;text-decoration:none;border-bottom:1px solid #eef3f5;transition:.12s" '+
           'onmouseover="this.style.background=\'#f0f8fa\'" onmouseout="this.style.background=\'\'">'+
           '<img src="'+cover+'" alt="" style="width:52px;height:52px;object-fit:cover;border-radius:10px;flex-shrink:0">'+
           '<span style="flex:1;min-width:0">'+

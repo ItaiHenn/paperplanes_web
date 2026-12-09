@@ -65,7 +65,7 @@ countries.forEach(c => {
 });
 
 eps.forEach(e => {
-  xml += `  <url><loc>${BASE}/episode.html?id=${encodeURIComponent(e.id)}</loc><lastmod>${e.date}</lastmod><priority>0.9</priority><changefreq>yearly</changefreq></url>\n`;
+  xml += `  <url><loc>${BASE}/episodes/${encodeURIComponent(e.id)}.html</loc><lastmod>${e.date}</lastmod><priority>0.9</priority><changefreq>yearly</changefreq></url>\n`;
 });
 
 xml += '</urlset>';
@@ -73,4 +73,5 @@ fs.writeFileSync(path.join(__dirname, 'sitemap.xml'), xml);
 
 console.log(`✅ sitemap.xml updated — ${eps.length} episodes, ${countries.length} countries, ${statics.length + eps.length + countries.length} total URLs`);
 console.log(`✅ episodes-meta.json updated — ${eps.length} entries`);
+require('./generate-episode-pages.js');
 console.log(`\nNext: git add sitemap.xml episodes-meta.json && git commit -m "Update sitemap" && git push`);

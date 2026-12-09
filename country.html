@@ -109,7 +109,7 @@
     genBox.innerHTML = '<div class="grid-cards">'+ genEps.map(function(e){
       var cover = e.cover || "assets/logo.jpg";
       var ttl = (T.lang==="en" && e.title_en) ? e.title_en : e.title;
-      return '<a class="card" href="episode.html?id='+e.id+'">'+
+      return '<a class="card" href="episodes/'+e.id+'.html">'+
         '<div class="card__media"><img src="'+cover+'" alt="'+ttl+'">'+
           '<span class="card__tag">🎙️ '+genTitle+'</span></div>'+
         '<div class="card__body">'+
@@ -167,7 +167,7 @@
   box.innerHTML = '<div class="grid-cards">'+ eps.map(function(e){
     var cover = e.cover || "assets/logo.jpg";
     var ttl = (T.lang==="en" && e.title_en) ? e.title_en : e.title;
-    return '<a class="card" href="episode.html?id='+e.id+'">'+
+    return '<a class="card" href="episodes/'+e.id+'.html">'+
       '<div class="card__media"><img src="'+cover+'" alt="'+ttl+'">'+
         '<span class="card__tag">'+c.flag+' '+nm(c)+'</span></div>'+
       '<div class="card__body">'+

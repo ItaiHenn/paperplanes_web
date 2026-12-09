@@ -206,7 +206,7 @@
       document.getElementById("lRelatedTitle").innerHTML = (I.book||"") + " " + T.t("lect_related_title");
       document.getElementById("lRelatedGrid").innerHTML = related.map(function(e){
         var cover = e.cover || "assets/logo.jpg";
-        return '<a class="card" href="episode.html?id='+e.id+'">'+
+        return '<a class="card" href="episodes/'+e.id+'.html">'+
           '<div class="card__media"><img src="'+cover+'" alt="'+e.title+'" loading="lazy"></div>'+
           '<div class="card__body"><h3 class="card__title">'+e.title+'</h3><p class="card__desc">'+(e.description||"")+'</p></div>'+
         '</a>';
