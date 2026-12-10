@@ -1,6 +1,9 @@
 {
   "framework": null,
   "outputDirectory": ".",
+  "redirects": [
+    { "source": "/guides.html", "destination": "/consulting.html", "permanent": true }
+  ],
   "rewrites": [
     { "source": "/esim", "destination": "/esim.html" },
     { "source": "/insurance", "destination": "/insurance.html" },

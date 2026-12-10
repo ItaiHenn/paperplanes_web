@@ -11,7 +11,7 @@
     nav_home:{he:"בית",en:"Home"},
     nav_where:{he:"איפה היינו?",en:"Where we've been"},
     nav_discounts:{he:"הטבות",en:"Discounts"},
-    nav_guides:{he:"מדריכים",en:"Guides"},
+    nav_guides:{he:"ייעוץ",en:"Consulting"},
     nav_lectures:{he:"הרצאות",en:"Lectures"},
     nav_about:{he:"על הפודקאסט",en:"About"},
     nav_contact:{he:"צרו קשר",en:"Contact"},

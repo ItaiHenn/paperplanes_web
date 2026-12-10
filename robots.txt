@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /admin.html
 Disallow: /workflow-guide.html
+Disallow: /archive/
 
 Sitemap: https://paperplanes.co.il/sitemap.xml
